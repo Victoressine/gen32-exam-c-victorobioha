@@ -13,7 +13,7 @@
     "test:schema": "jest tests/model",
     "test:deploy": "jest tests/deploy",
     "test:client": "jest tests/utils tests/api tests/app",
-    "dev": "vite client"
+    "dev": "vite client --config vite.config.mjs"
   },
   "devDependencies": {
     "@babel/core": "^7.26.0",
